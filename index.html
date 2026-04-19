@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Imperial Heating & Cooling</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900 text-white font-sans">
+
+  <!-- HERO -->
+  <section class="text-center py-16 px-6 bg-gradient-to-b from-black to-gray-900">
+    <h1 class="text-4xl font-bold tracking-wide">IMPERIAL HEATING & COOLING</h1>
+    <!-- <p class="text-xl mt-2 text-gray-300">Heating & Cooling</p> -->
+
+    <p class="mt-6 text-lg text-gray-400">Reliable • Professional • Local Service</p>
+
+    <div class="mt-8 flex justify-center gap-4 flex-wrap">
+      <a href="tel:18433250833" class="bg-red-600 hover:bg-red-700 px-8 py-4 rounded-xl font-semibold text-lg shadow-lg">
+        📞 Call Now
+      </a>
+
+      <a href="sms:18433250833" class="bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-xl font-semibold text-lg shadow-lg">
+        💬 Text Us
+      </a>
+    </div>
+  </section>
+
+  <!-- SPECIAL OFFERS -->
+  <section class="py-12 px-6 bg-gray-800 text-center">
+    <h2 class="text-3xl font-bold mb-8">🔥 Special Offers</h2>
+
+    <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+      <div class="bg-black p-8 rounded-2xl shadow-xl border border-gray-700">
+        <h3 class="text-2xl font-bold text-red-500">Any Repair</h3>
+        <p class="text-4xl font-bold mt-4">$200</p>
+        <p class="text-gray-400 mt-2">Limited Time Offer</p>
+      </div>
+
+      <div class="bg-black p-8 rounded-2xl shadow-xl border border-gray-700">
+        <h3 class="text-2xl font-bold text-blue-400">System Tune-Up</h3>
+        <p class="text-4xl font-bold mt-4">$75</p>
+        <p class="text-gray-400 mt-2">Keep your system running efficiently</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="py-12 px-6 text-center">
+    <h2 class="text-3xl font-bold mb-8">Our Services</h2>
+
+    <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+      <div class="bg-gray-800 p-6 rounded-xl shadow">
+        🔥 Heating Repair
+      </div>
+      <div class="bg-gray-800 p-6 rounded-xl shadow">
+        ❄️ Cooling Repair
+      </div>
+      <div class="bg-gray-800 p-6 rounded-xl shadow">
+        🛠 Installation & Maintenance
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section class="py-12 px-6 bg-gray-800">
+    <h2 class="text-3xl font-bold text-center mb-8">Request Service</h2>
+
+    <form id="contactForm" class="max-w-md mx-auto space-y-4">
+      <input id="name" type="text" placeholder="Name" class="w-full p-4 rounded bg-gray-900 border border-gray-700" required />
+      <input id="phone" type="tel" placeholder="Phone" class="w-full p-4 rounded bg-gray-900 border border-gray-700" required />
+      <textarea id="message" placeholder="Describe your issue..." class="w-full p-4 rounded bg-gray-900 border border-gray-700"></textarea>
+
+      <button type="submit" class="w-full bg-green-600 hover:bg-green-700 p-4 rounded-xl font-bold text-lg shadow-lg">
+        Send Request
+      </button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-6 bg-black">
+    <p class="text-lg">📞 (843) 325-0833</p>
+    <p class="text-gray-500">Myrtle Beach, SC</p>
+    <p class="text-gray-500">© 2026 Imperial Heating & Cooling. All rights reserved.</p>
+  </footer>
+
+  <!-- SCRIPT: SEND TEXT -->
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const name = document.getElementById("name").value;
+      const phone = document.getElementById("phone").value;
+      const message = document.getElementById("message").value;
+
+      const smsMessage = `HVAC Request:
+Name: ${name}
+Phone: ${phone}
+Issue: ${message}`;
+
+      const encodedMessage = encodeURIComponent(smsMessage);
+
+      // Opens SMS app with pre-filled message
+      window.location.href = `sms:18433250833?body=${encodedMessage}`;
+    });
+  </script>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Imperial Heating & Cooling</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- HERO -->
+  <section class="bg-black text-white text-center p-10">
+    <h1 class="text-4xl font-bold">IMPERIAL HEATING & COOLING</h1>
+    <p class="mt-4 text-lg">Fast • Reliable • Local HVAC Service</p>
+
+    <div class="mt-6 space-x-4">
+      <a href="tel:18433250833" class="bg-red-500 px-6 py-3 rounded text-white font-bold">
+        Call Now
+      </a>
+
+      <a href="sms:18433250833" class="bg-blue-500 px-6 py-3 rounded text-white font-bold">
+        Text Us
+      </a>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="p-10 text-center">
+    <h2 class="text-2xl font-bold mb-6">Our Services</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded shadow">
+        🔥 Heating Repair
+      </div>
+      <div class="bg-white p-6 rounded shadow">
+        ❄️ Cooling Repair
+      </div>
+      <div class="bg-white p-6 rounded shadow">
+        🛠 Maintenance & Install
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section class="bg-white p-10">
+    <h2 class="text-2xl font-bold text-center mb-6">Request Service</h2>
+
+    <form class="max-w-md mx-auto space-y-4">
+      <input type="text" placeholder="Name" class="w-full p-3 border rounded" required />
+      <input type="tel" placeholder="Phone" class="w-full p-3 border rounded" required />
+      <textarea placeholder="Describe your issue..." class="w-full p-3 border rounded"></textarea>
+
+      <button class="w-full bg-black text-white p-3 rounded font-bold">
+        Send Request
+      </button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center p-6 bg-gray-200">
+    <p>📞 (843) 325-0833</p>
+    <p>Myrtle Beach, SC</p>
+    <p>© 2026 Imperial Heating & Cooling</p>
+  </footer>
+
+</body>
+</html>
